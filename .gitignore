@@ -1,0 +1,12 @@
+# Lidar data
+lidar/
+
+# PDF files
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
